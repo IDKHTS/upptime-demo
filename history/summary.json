@@ -13,7 +13,7 @@
     "time": 309,
     "timeDay": 272,
     "timeWeek": 195,
-    "timeMonth": 224,
+    "timeMonth": 225,
     "timeYear": 301,
     "dailyMinutesDown": {}
   },
@@ -27,11 +27,11 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "66.47%",
+    "uptimeYear": "66.43%",
     "time": 109,
     "timeDay": 24,
     "timeWeek": 29,
-    "timeMonth": 31,
+    "timeMonth": 32,
     "timeYear": 104,
     "dailyMinutesDown": {
       "2026-08-16": 495,
@@ -95,7 +95,7 @@
       "2026-09-25": 1440,
       "2026-09-24": 1440,
       "2026-09-23": 1440,
-      "2026-12-24": 273,
+      "2026-12-24": 478,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -172,13 +172,13 @@
     "url": "https://snapmaker.cn/",
     "icon": "https://icons.duckduckgo.com/ip3/snapmaker.cn.ico",
     "slug": "cn-org-home",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
-    "time": 2242,
+    "time": 2243,
     "timeDay": 1477,
     "timeWeek": 2564,
     "timeMonth": 2855,
@@ -194,7 +194,8 @@
       "2026-04-24": 60,
       "2026-04-28": 214,
       "2026-04-27": 1,
-      "2026-05-02": 41
+      "2026-05-02": 41,
+      "2026-12-24": 0
     }
   },
   {
@@ -211,7 +212,7 @@
     "time": 473,
     "timeDay": 288,
     "timeWeek": 380,
-    "timeMonth": 430,
+    "timeMonth": 426,
     "timeYear": 487,
     "dailyMinutesDown": {
       "2026-01-26": 37,
@@ -238,7 +239,7 @@
     "time": 528,
     "timeDay": 705,
     "timeWeek": 689,
-    "timeMonth": 721,
+    "timeMonth": 730,
     "timeYear": 556,
     "dailyMinutesDown": {
       "2026-02-06": 75,
@@ -259,7 +260,7 @@
     "time": 400,
     "timeDay": 348,
     "timeWeek": 376,
-    "timeMonth": 401,
+    "timeMonth": 406,
     "timeYear": 399,
     "dailyMinutesDown": {
       "2026-01-10": 21,
@@ -285,7 +286,7 @@
     "time": 145,
     "timeDay": 53,
     "timeWeek": 101,
-    "timeMonth": 214,
+    "timeMonth": 205,
     "timeYear": 145,
     "dailyMinutesDown": {}
   },
@@ -303,7 +304,7 @@
     "time": 82,
     "timeDay": 124,
     "timeWeek": 109,
-    "timeMonth": 209,
+    "timeMonth": 214,
     "timeYear": 100,
     "dailyMinutesDown": {}
   },
@@ -321,7 +322,7 @@
     "time": 88,
     "timeDay": 196,
     "timeWeek": 145,
-    "timeMonth": 219,
+    "timeMonth": 222,
     "timeYear": 104,
     "dailyMinutesDown": {}
   },
@@ -339,7 +340,7 @@
     "time": 71,
     "timeDay": 38,
     "timeWeek": 79,
-    "timeMonth": 159,
+    "timeMonth": 163,
     "timeYear": 85,
     "dailyMinutesDown": {}
   },
@@ -357,7 +358,7 @@
     "time": 94,
     "timeDay": 63,
     "timeWeek": 142,
-    "timeMonth": 259,
+    "timeMonth": 261,
     "timeYear": 117,
     "dailyMinutesDown": {}
   },
@@ -375,7 +376,7 @@
     "time": 83,
     "timeDay": 162,
     "timeWeek": 123,
-    "timeMonth": 215,
+    "timeMonth": 218,
     "timeYear": 101,
     "dailyMinutesDown": {}
   },
@@ -393,7 +394,7 @@
     "time": 245,
     "timeDay": 204,
     "timeWeek": 111,
-    "timeMonth": 141,
+    "timeMonth": 139,
     "timeYear": 245,
     "dailyMinutesDown": {
       "2026-01-10": 33,
